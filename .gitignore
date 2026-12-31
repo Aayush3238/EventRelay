@@ -4,6 +4,8 @@ node_modules/
 dist/
 coverage/
 *.log
+# playwright browser artifacts (from local UI verification runs)
+.playwright-mcp/
 # private build / dev notes — never commit these
 build-log.private.md
 *-notes.private.md
