@@ -6,4 +6,5 @@ build-log.private.md
 TESTING.md
 USER_MANUAL.md
 CODEBASE_GUIDE.md
+FUNCTIONALITY_GUIDE.md
 scripts/load-test.js
